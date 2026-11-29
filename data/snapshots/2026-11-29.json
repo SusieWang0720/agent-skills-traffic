@@ -1,0 +1,236 @@
+{
+  "fetched_at": "2026-11-29T08:03:17.696666+00:00",
+  "views": {
+    "count": 275,
+    "uniques": 86,
+    "views": [
+      {
+        "timestamp": "2026-11-15T00:00:00Z",
+        "count": 13,
+        "uniques": 12
+      },
+      {
+        "timestamp": "2026-11-16T00:00:00Z",
+        "count": 8,
+        "uniques": 7
+      },
+      {
+        "timestamp": "2026-11-17T00:00:00Z",
+        "count": 8,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-18T00:00:00Z",
+        "count": 48,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-19T00:00:00Z",
+        "count": 26,
+        "uniques": 11
+      },
+      {
+        "timestamp": "2026-11-20T00:00:00Z",
+        "count": 14,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-11-21T00:00:00Z",
+        "count": 4,
+        "uniques": 2
+      },
+      {
+        "timestamp": "2026-11-22T00:00:00Z",
+        "count": 7,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-11-23T00:00:00Z",
+        "count": 25,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-11-24T00:00:00Z",
+        "count": 58,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-11-25T00:00:00Z",
+        "count": 21,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 9,
+        "uniques": 5
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 22,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 12,
+        "uniques": 8
+      }
+    ]
+  },
+  "clones": {
+    "count": 372,
+    "uniques": 165,
+    "clones": [
+      {
+        "timestamp": "2026-11-15T00:00:00Z",
+        "count": 62,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-16T00:00:00Z",
+        "count": 17,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-11-17T00:00:00Z",
+        "count": 11,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-18T00:00:00Z",
+        "count": 21,
+        "uniques": 18
+      },
+      {
+        "timestamp": "2026-11-19T00:00:00Z",
+        "count": 24,
+        "uniques": 19
+      },
+      {
+        "timestamp": "2026-11-20T00:00:00Z",
+        "count": 17,
+        "uniques": 10
+      },
+      {
+        "timestamp": "2026-11-21T00:00:00Z",
+        "count": 33,
+        "uniques": 22
+      },
+      {
+        "timestamp": "2026-11-22T00:00:00Z",
+        "count": 56,
+        "uniques": 14
+      },
+      {
+        "timestamp": "2026-11-23T00:00:00Z",
+        "count": 26,
+        "uniques": 16
+      },
+      {
+        "timestamp": "2026-11-24T00:00:00Z",
+        "count": 44,
+        "uniques": 27
+      },
+      {
+        "timestamp": "2026-11-25T00:00:00Z",
+        "count": 27,
+        "uniques": 15
+      },
+      {
+        "timestamp": "2026-11-26T00:00:00Z",
+        "count": 14,
+        "uniques": 9
+      },
+      {
+        "timestamp": "2026-11-27T00:00:00Z",
+        "count": 15,
+        "uniques": 8
+      },
+      {
+        "timestamp": "2026-11-28T00:00:00Z",
+        "count": 5,
+        "uniques": 5
+      }
+    ]
+  },
+  "referrers": [
+    {
+      "referrer": "github.com",
+      "count": 19,
+      "uniques": 8
+    },
+    {
+      "referrer": "Google",
+      "count": 18,
+      "uniques": 15
+    },
+    {
+      "referrer": "tencentcloud.com",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "paths": [
+    {
+      "path": "/Tencent-RTC/agent-skills",
+      "title": "Overview",
+      "count": 80,
+      "uniques": 35
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/issues",
+      "title": "/issues",
+      "count": 23,
+      "uniques": 2
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/pulls",
+      "title": "/pulls",
+      "count": 12,
+      "uniques": 5
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
+      "title": "/blob/main/README.zh.md",
+      "count": 8,
+      "uniques": 6
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/discussions",
+      "title": "/discussions",
+      "count": 8,
+      "uniques": 5
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+      "title": "/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+      "count": 7,
+      "uniques": 6
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc/SKILL.md",
+      "title": "/blob/main/skills/trtc/SKILL.md",
+      "count": 6,
+      "uniques": 4
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/tree/main/skills/trtc-ai-oral-coach",
+      "title": "/tree/main/skills/trtc-ai-oral-coach",
+      "count": 6,
+      "uniques": 3
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/pull/37",
+      "title": "/pull/37",
+      "count": 5,
+      "uniques": 3
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/pull/38",
+      "title": "/pull/38",
+      "count": 5,
+      "uniques": 3
+    }
+  ],
+  "stars": 16,
+  "forks": 8
+}
