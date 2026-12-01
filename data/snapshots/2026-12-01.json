@@ -1,14 +1,9 @@
 {
-  "fetched_at": "2026-12-01T03:25:22.195406+00:00",
+  "fetched_at": "2026-12-01T16:47:17.595600+00:00",
   "views": {
-    "count": 266,
-    "uniques": 80,
+    "count": 280,
+    "uniques": 79,
     "views": [
-      {
-        "timestamp": "2026-11-16T00:00:00Z",
-        "count": 8,
-        "uniques": 7
-      },
       {
         "timestamp": "2026-11-17T00:00:00Z",
         "count": 8,
@@ -73,18 +68,18 @@
         "timestamp": "2026-11-29T00:00:00Z",
         "count": 4,
         "uniques": 4
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 22,
+        "uniques": 6
       }
     ]
   },
   "clones": {
-    "count": 323,
-    "uniques": 163,
+    "count": 311,
+    "uniques": 160,
     "clones": [
-      {
-        "timestamp": "2026-11-16T00:00:00Z",
-        "count": 17,
-        "uniques": 9
-      },
       {
         "timestamp": "2026-11-17T00:00:00Z",
         "count": 11,
@@ -149,6 +144,11 @@
         "timestamp": "2026-11-29T00:00:00Z",
         "count": 13,
         "uniques": 7
+      },
+      {
+        "timestamp": "2026-11-30T00:00:00Z",
+        "count": 5,
+        "uniques": 3
       }
     ]
   },
@@ -174,7 +174,7 @@
       "path": "/Tencent-RTC/agent-skills",
       "title": "Overview",
       "count": 78,
-      "uniques": 34
+      "uniques": 33
     },
     {
       "path": "/Tencent-RTC/agent-skills/issues",
@@ -189,6 +189,12 @@
       "uniques": 5
     },
     {
+      "path": "/Tencent-RTC/agent-skills/tree/main/skills",
+      "title": "/tree/main/skills",
+      "count": 10,
+      "uniques": 2
+    },
+    {
       "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
       "title": "/blob/main/README.zh.md",
       "count": 8,
@@ -201,14 +207,14 @@
       "uniques": 6
     },
     {
-      "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc/SKILL.md",
-      "title": "/blob/main/skills/trtc/SKILL.md",
-      "count": 6,
-      "uniques": 4
+      "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc-chat/references/vue3.md",
+      "title": "/blob/main/skills/trtc-chat/references/vue3.md",
+      "count": 7,
+      "uniques": 2
     },
     {
-      "path": "/Tencent-RTC/agent-skills/discussions",
-      "title": "/discussions",
+      "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc/SKILL.md",
+      "title": "/blob/main/skills/trtc/SKILL.md",
       "count": 6,
       "uniques": 4
     },
@@ -219,16 +225,10 @@
       "uniques": 3
     },
     {
-      "path": "/Tencent-RTC/agent-skills/pull/37",
-      "title": "/pull/37",
-      "count": 5,
-      "uniques": 3
-    },
-    {
-      "path": "/Tencent-RTC/agent-skills/pull/38",
-      "title": "/pull/38",
-      "count": 5,
-      "uniques": 3
+      "path": "/Tencent-RTC/agent-skills/tree/main/skills/trtc-call",
+      "title": "/tree/main/skills/trtc-call",
+      "count": 6,
+      "uniques": 2
     }
   ],
   "stars": 16,
