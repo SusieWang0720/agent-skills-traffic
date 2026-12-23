@@ -7401,6 +7401,23 @@
         "count": 2,
         "uniques": 1
       }
+    ],
+    "2026-12-23": [
+      {
+        "referrer": "Google",
+        "count": 20,
+        "uniques": 16
+      },
+      {
+        "referrer": "github.com",
+        "count": 7,
+        "uniques": 7
+      },
+      {
+        "referrer": "trtc.io",
+        "count": 2,
+        "uniques": 1
+      }
     ]
   },
   "path_history": {
@@ -17881,6 +17898,68 @@
         "count": 3,
         "uniques": 2
       }
+    ],
+    "2026-12-23": [
+      {
+        "path": "/Tencent-RTC/agent-skills",
+        "title": "Overview",
+        "count": 59,
+        "uniques": 36
+      },
+      {
+        "path": "/tencent-rtc/agent-skills",
+        "title": "Overview",
+        "count": 11,
+        "uniques": 7
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
+        "title": "/blob/main/README.zh.md",
+        "count": 6,
+        "uniques": 6
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/issues",
+        "title": "/issues",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/pulls",
+        "title": "/pulls",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/tree/main/skills",
+        "title": "/tree/main/skills",
+        "count": 4,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/insights",
+        "title": "/insights",
+        "count": 4,
+        "uniques": 1
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/discussions",
+        "title": "/discussions",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc-ai-oral-coach/README.md",
+        "title": "/blob/main/skills/trtc-ai-oral-coach/README.md",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/tree/main/skills/trtc-ai-realtime-interpreter",
+        "title": "/tree/main/skills/trtc-ai-realtime-interpreter",
+        "count": 3,
+        "uniques": 2
+      }
     ]
   },
   "repo_stats": {
@@ -18559,7 +18638,11 @@
     "2026-12-22": {
       "stars": 18,
       "forks": 9
+    },
+    "2026-12-23": {
+      "stars": 18,
+      "forks": 9
     }
   },
-  "last_updated": "2026-12-22T19:46:02.120075+00:00"
+  "last_updated": "2026-12-23T06:41:42.575118+00:00"
 }
