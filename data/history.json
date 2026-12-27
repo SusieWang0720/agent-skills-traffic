@@ -748,6 +748,10 @@
     "2026-12-25": {
       "count": 18,
       "uniques": 16
+    },
+    "2026-12-26": {
+      "count": 15,
+      "uniques": 8
     }
   },
   "clones": {
@@ -1498,6 +1502,10 @@
     "2026-12-25": {
       "count": 29,
       "uniques": 22
+    },
+    "2026-12-26": {
+      "count": 31,
+      "uniques": 13
     }
   },
   "referrer_history": {
@@ -7500,6 +7508,23 @@
         "referrer": "trtc.io",
         "count": 3,
         "uniques": 2
+      }
+    ],
+    "2026-12-27": [
+      {
+        "referrer": "Google",
+        "count": 21,
+        "uniques": 16
+      },
+      {
+        "referrer": "github.com",
+        "count": 9,
+        "uniques": 9
+      },
+      {
+        "referrer": "trtc.io",
+        "count": 4,
+        "uniques": 3
       }
     ]
   },
@@ -18229,6 +18254,68 @@
         "count": 3,
         "uniques": 3
       }
+    ],
+    "2026-12-27": [
+      {
+        "path": "/Tencent-RTC/agent-skills",
+        "title": "Overview",
+        "count": 66,
+        "uniques": 41
+      },
+      {
+        "path": "/tencent-rtc/agent-skills",
+        "title": "Overview",
+        "count": 28,
+        "uniques": 9
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
+        "title": "/blob/main/README.zh.md",
+        "count": 10,
+        "uniques": 8
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/pulls",
+        "title": "/pulls",
+        "count": 6,
+        "uniques": 5
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/CLAUDE.md",
+        "title": "/blob/main/CLAUDE.md",
+        "count": 4,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/CODEBUDDY.md",
+        "title": "/blob/main/CODEBUDDY.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+        "title": "/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/discussions",
+        "title": "/discussions",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/issues",
+        "title": "/issues",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/tree/main",
+        "title": "/tree/main",
+        "count": 3,
+        "uniques": 3
+      }
     ]
   },
   "repo_stats": {
@@ -18923,7 +19010,11 @@
     "2026-12-26": {
       "stars": 18,
       "forks": 9
+    },
+    "2026-12-27": {
+      "stars": 18,
+      "forks": 9
     }
   },
-  "last_updated": "2026-12-26T17:53:35.197080+00:00"
+  "last_updated": "2026-12-27T06:42:38.052864+00:00"
 }
