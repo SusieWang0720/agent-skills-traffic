@@ -752,6 +752,10 @@
     "2026-12-26": {
       "count": 15,
       "uniques": 8
+    },
+    "2026-12-27": {
+      "count": 6,
+      "uniques": 4
     }
   },
   "clones": {
@@ -1506,6 +1510,10 @@
     "2026-12-26": {
       "count": 31,
       "uniques": 13
+    },
+    "2026-12-27": {
+      "count": 465,
+      "uniques": 18
     }
   },
   "referrer_history": {
@@ -7515,6 +7523,23 @@
         "referrer": "Google",
         "count": 21,
         "uniques": 16
+      },
+      {
+        "referrer": "github.com",
+        "count": 9,
+        "uniques": 9
+      },
+      {
+        "referrer": "trtc.io",
+        "count": 4,
+        "uniques": 3
+      }
+    ],
+    "2026-12-28": [
+      {
+        "referrer": "Google",
+        "count": 20,
+        "uniques": 15
       },
       {
         "referrer": "github.com",
@@ -18316,6 +18341,68 @@
         "count": 3,
         "uniques": 3
       }
+    ],
+    "2026-12-28": [
+      {
+        "path": "/Tencent-RTC/agent-skills",
+        "title": "Overview",
+        "count": 67,
+        "uniques": 41
+      },
+      {
+        "path": "/tencent-rtc/agent-skills",
+        "title": "Overview",
+        "count": 27,
+        "uniques": 8
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
+        "title": "/blob/main/README.zh.md",
+        "count": 11,
+        "uniques": 9
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/pulls",
+        "title": "/pulls",
+        "count": 5,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/CLAUDE.md",
+        "title": "/blob/main/CLAUDE.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/CODEBUDDY.md",
+        "title": "/blob/main/CODEBUDDY.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+        "title": "/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+        "count": 3,
+        "uniques": 3
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/.codebuddy-plugin/plugin.json",
+        "title": "/blob/main/.codebuddy-plugin/plugin.json",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 3,
+        "uniques": 2
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/insights",
+        "title": "/insights",
+        "count": 3,
+        "uniques": 2
+      }
     ]
   },
   "repo_stats": {
@@ -19014,7 +19101,11 @@
     "2026-12-27": {
       "stars": 18,
       "forks": 9
+    },
+    "2026-12-28": {
+      "stars": 18,
+      "forks": 9
     }
   },
-  "last_updated": "2026-12-27T18:18:36.895968+00:00"
+  "last_updated": "2026-12-28T07:33:15.592396+00:00"
 }
