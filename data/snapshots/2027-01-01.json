@@ -1,14 +1,9 @@
 {
-  "fetched_at": "2027-01-01T07:44:48.099745+00:00",
+  "fetched_at": "2027-01-01T20:37:55.269869+00:00",
   "views": {
-    "count": 331,
-    "uniques": 120,
+    "count": 351,
+    "uniques": 126,
     "views": [
-      {
-        "timestamp": "2026-12-17T00:00:00Z",
-        "count": 5,
-        "uniques": 5
-      },
       {
         "timestamp": "2026-12-18T00:00:00Z",
         "count": 16,
@@ -73,18 +68,18 @@
         "timestamp": "2026-12-30T00:00:00Z",
         "count": 24,
         "uniques": 11
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
+        "count": 25,
+        "uniques": 19
       }
     ]
   },
   "clones": {
-    "count": 833,
-    "uniques": 173,
+    "count": 864,
+    "uniques": 185,
     "clones": [
-      {
-        "timestamp": "2026-12-17T00:00:00Z",
-        "count": 12,
-        "uniques": 11
-      },
       {
         "timestamp": "2026-12-18T00:00:00Z",
         "count": 13,
@@ -149,6 +144,11 @@
         "timestamp": "2026-12-30T00:00:00Z",
         "count": 15,
         "uniques": 12
+      },
+      {
+        "timestamp": "2026-12-31T00:00:00Z",
+        "count": 43,
+        "uniques": 25
       }
     ]
   },
@@ -173,8 +173,8 @@
     {
       "path": "/Tencent-RTC/agent-skills",
       "title": "Overview",
-      "count": 71,
-      "uniques": 47
+      "count": 73,
+      "uniques": 46
     },
     {
       "path": "/tencent-rtc/agent-skills",
@@ -185,8 +185,8 @@
     {
       "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
       "title": "/blob/main/README.zh.md",
-      "count": 12,
-      "uniques": 9
+      "count": 14,
+      "uniques": 11
     },
     {
       "path": "/Tencent-RTC/agent-skills/tree/main/skills",
@@ -204,6 +204,12 @@
       "path": "/Tencent-RTC/agent-skills/pulls",
       "title": "/pulls",
       "count": 5,
+      "uniques": 5
+    },
+    {
+      "path": "/Tencent-RTC/agent-skills/blob/main/CODEBUDDY.md",
+      "title": "/blob/main/CODEBUDDY.md",
+      "count": 4,
       "uniques": 4
     },
     {
@@ -221,12 +227,6 @@
     {
       "path": "/Tencent-RTC/agent-skills/blob/main/README.md",
       "title": "/blob/main/README.md",
-      "count": 4,
-      "uniques": 3
-    },
-    {
-      "path": "/Tencent-RTC/agent-skills/insights",
-      "title": "/insights",
       "count": 4,
       "uniques": 3
     }
