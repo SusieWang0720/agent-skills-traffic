@@ -772,6 +772,10 @@
     "2026-12-31": {
       "count": 25,
       "uniques": 19
+    },
+    "2027-01-01": {
+      "count": 25,
+      "uniques": 14
     }
   },
   "clones": {
@@ -1546,6 +1550,10 @@
     "2026-12-31": {
       "count": 43,
       "uniques": 25
+    },
+    "2027-01-01": {
+      "count": 53,
+      "uniques": 31
     }
   },
   "referrer_history": {
@@ -7645,6 +7653,23 @@
         "referrer": "github.com",
         "count": 11,
         "uniques": 11
+      },
+      {
+        "referrer": "trtc.io",
+        "count": 3,
+        "uniques": 3
+      }
+    ],
+    "2027-01-02": [
+      {
+        "referrer": "Google",
+        "count": 17,
+        "uniques": 12
+      },
+      {
+        "referrer": "github.com",
+        "count": 10,
+        "uniques": 10
       },
       {
         "referrer": "trtc.io",
@@ -18751,6 +18776,68 @@
         "count": 4,
         "uniques": 3
       }
+    ],
+    "2027-01-02": [
+      {
+        "path": "/Tencent-RTC/agent-skills",
+        "title": "Overview",
+        "count": 68,
+        "uniques": 45
+      },
+      {
+        "path": "/tencent-rtc/agent-skills",
+        "title": "Overview",
+        "count": 36,
+        "uniques": 7
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/README.zh.md",
+        "title": "/blob/main/README.zh.md",
+        "count": 13,
+        "uniques": 11
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/tree/main/skills",
+        "title": "/tree/main/skills",
+        "count": 7,
+        "uniques": 5
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+        "title": "/blob/main/skills/trtc-ai-realtime-interpreter/README.zh-CN.md",
+        "count": 7,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/skills/trtc/SKILL.md",
+        "title": "/blob/main/skills/trtc/SKILL.md",
+        "count": 7,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/LICENSE",
+        "title": "/blob/main/LICENSE",
+        "count": 6,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/tree/main",
+        "title": "/tree/main",
+        "count": 6,
+        "uniques": 4
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/pulls",
+        "title": "/pulls",
+        "count": 5,
+        "uniques": 5
+      },
+      {
+        "path": "/Tencent-RTC/agent-skills/blob/main/CODEBUDDY.md",
+        "title": "/blob/main/CODEBUDDY.md",
+        "count": 4,
+        "uniques": 4
+      }
     ]
   },
   "repo_stats": {
@@ -19469,7 +19556,11 @@
     "2027-01-01": {
       "stars": 18,
       "forks": 9
+    },
+    "2027-01-02": {
+      "stars": 18,
+      "forks": 9
     }
   },
-  "last_updated": "2027-01-01T20:37:55.269869+00:00"
+  "last_updated": "2027-01-02T07:19:40.439272+00:00"
 }
